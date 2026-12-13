@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #faf9f4;
+  color: #1c2821;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.5;
+}
+
+section, .contenedor-flex, footer {
+  max-width: 1000px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+/* Cabecera con Grid y sticky */
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: #ffffff;
+  border-bottom: 2px solid #d7e4db;
+}
+
+.contenedor-flex {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding-block: 12px;
+}
+
+.cabecera h1 {
+  color: #174631;
+  font-size: 22px;
+}
+
+nav {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 8px;
+}
+
+nav a {
+  color: #275840;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: #e4f1e8;
+}
+
+/* Portada centrada en Grid */
+.portada {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  text-align: center;
+  min-height: 60vh;
+  gap: 12px;
+  padding-block: 42px;
+  background-color: #e9f4ed;
+}
+
+.portada h2 {
+  color: #174631;
+  font-size: 30px;
+}
+
+.portada p {
+  color: #485d51;
+  font-size: 15px;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 10px 18px;
+  background-color: #226044;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.boton:hover {
+  background-color: #174631;
+}
+
+/* Carta y tarjetas con Grid */
+.carta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-block: 42px;
+}
+
+.plato {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 8px;
+  padding: 18px;
+  background-color: #ffffff;
+  border: 1px solid #d1dfd5;
+  border-radius: 10px;
+}
+
+.plato h3 {
+  color: #1c2821;
+  font-size: 17px;
+}
+
+.plato p {
+  color: #506257;
+  font-size: 14px;
+}
+
+.precio {
+  color: #226044;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.plato.novedad {
+  position: relative;
+  border: 2px solid #52b788;
+}
+
+.etiqueta {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background-color: #d8f3dc;
+  color: #174631;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* Pie de página con Grid */
+.pie {
+  border-top: 2px solid #d7e4db;
+  padding-block: 28px;
+  text-align: center;
+}
+
+.enlaces-pie {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.enlaces-pie a {
+  color: #275840;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.copyright {
+  color: #6d7e74;
+  font-size: 12px;
+}
